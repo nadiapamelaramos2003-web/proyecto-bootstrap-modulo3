@@ -1,0 +1,12 @@
+body{
+background:#f4f4f4;
+}
+
+.carousel-img{
+height:500px;
+object-fit:cover;
+}
+
+.card{
+margin-bottom:20px;
+}
